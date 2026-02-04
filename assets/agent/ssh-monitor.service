@@ -1,0 +1,11 @@
+[Unit]
+Description=SSH Connection Monitor (PAM hook)
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/true
+RemainAfterExit=true
+
+[Install]
+WantedBy=multi-user.target
